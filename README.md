@@ -4,7 +4,7 @@ SQL analysis of a content moderation database: which queues missed their SLA, wh
 
 **Tools:** SQLite, DB Browser for SQLite
 
-**Data:** 117,590 cases across 6 queues, with 72 agents. The data ends on November 29, 2026.
+**Data:** 117,590 cases across 6 queues, with 72 agents. The data ends on November 29, 2026.This is a synthetic practice dataset.
 
 **SLA:** 90% of cases closed within 12 hours (Hate Speech, Hindi, Abuse, Spanish) or 24 hours (Spam, Appeals).
 
