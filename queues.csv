@@ -1,0 +1,7 @@
+queue_id,queue_name,language,sla_hours,sla_target_pct
+1,Spam,English,24,90
+2,Abuse,English,12,90
+3,Hate Speech,English,12,90
+4,Hindi,Hindi,12,90
+5,Spanish,Spanish,12,90
+6,Appeals,English,24,90
